@@ -4,11 +4,28 @@ Just have fun here! Write code and play with robots!
 
 ***
 
-## Raspberry Pi setup
+## Get started
 * Buy a RPi.
 * Install an Operating System on RPi
-
-## RobotX C library
+* Connect to monitor
+* Connect to WIFI
+* Install prerequiste packages
 * Clone the package
 * Compile the code
 * Run examples
+
+## Tutorials
+* Write a simple executable program
+* Write a simple library 
+* Link other libray such as OPENCV, ...
+* GPIO
+* PWM
+* I2C
+* SPI
+* UART
+* ...
+## Reference
+* common libs
+* rpi libs
+* MFRC522 mifare libs
+* Structures, variables, functions
