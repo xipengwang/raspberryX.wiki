@@ -28,4 +28,5 @@ Just have fun here! Write code and play with robots!
 * common libs
 * rpi libs
 * MFRC522 mifare libs
+* [RasPi Pin Despriptions](raspi_pin_description)
 * [Structures, variables, functions](structures_variable_functions)
