@@ -28,4 +28,4 @@ Just have fun here! Write code and play with robots!
 * common libs
 * rpi libs
 * MFRC522 mifare libs
-* Structures, variables, functions
+* [Structures, variables, functions](structures_variable_functions)
