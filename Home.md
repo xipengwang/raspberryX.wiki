@@ -18,8 +18,8 @@ Just have fun here! Write code and play with robots!
 * Write a simple executable program
 * Write a simple library 
 * Link other libray such as OPENCV, ...
-* GPIO
-* PWM
+* [GPIO](gpio_example)
+* [PWM](pwm_example)
 * I2C
 * SPI
 * UART
