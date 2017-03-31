@@ -42,11 +42,11 @@ GPIO03 - PIN_05: I2C0 - SCL1 [ALT0]
 ***
 
 * SPI PINs are defined as follow: ([Examples]()) <br>
-GPIO07 - PIN_: SPI0 - CE1 [ALT0] <br>
-GPIO08 - PIN_: SPI0 - CE0 [ALT0] <br>
-GPIO09 - PIN_: SPI0 - MISO [ALT0] <br>
-GPIO10 - PIN_: SPI0 - MOSI [ALT0] <br>
-GPIO11 - PIN_: SPI0 - SCLK [ALT0] <br>
+GPIO08 - PIN_24: SPI0 - CE0 [ALT0] <br>
+GPIO07 - PIN_26: SPI0 - CE1 [ALT0] <br>
+GPIO09 - PIN_21: SPI0 - MISO [ALT0] <br>
+GPIO10 - PIN_19: SPI0 - MOSI [ALT0] <br>
+GPIO11 - PIN_23: SPI0 - SCLK [ALT0] <br>
 ***
 
 * UART PINs are defined as follow: ([Examples]()) <br>
