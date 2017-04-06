@@ -50,3 +50,5 @@ GPIO11 - PIN_23: SPI0 - SCLK [ALT0] <br>
 ***
 
 * UART PINs are defined as follow: ([Examples]()) <br>
+GPIO014 - PIN_8: UART - TX0 [ALT0] <br>
+GPIO015 - PIN_10: UART - RX1 [ALT0] <br>
