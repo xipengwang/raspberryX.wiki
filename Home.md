@@ -27,18 +27,17 @@ Just have fun here! Write code and play with robots!
    * In the terminal, type in: `sudo ./print-test`
 
 ## Tutorials
-* Write a simple executable program
-* Write a simple library 
-* Link other libray such as OPENCV, ...
+* [Write a simple executable program](Write_a_simple_executable_program)
+* [Write a simple library program](Write_a_simple_library_program)
+* Link other library such as [OPENCV]()
 * [GPIO](gpio_example)
 * [PWM](pwm_example)
-* I2C
-* SPI
-* UART
-* ...
+* [I2C](i2c_example)
+* [SPI](spi_example)
+* [UART](uart_example)
 ## Reference
-* common libs
-* rpi libs
-* MFRC522 mifare libs
+* [common_library]()
+* [rpi_library]()
+* [MFRC522_Library]()
 * [RasPi Pin Despriptions](raspi_pin_description)
 * [Structures, variables, functions](structures_variable_functions)
