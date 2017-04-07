@@ -1,4 +1,6 @@
 # RasPi Pin Despriptions
+***
+![j8header-3b-large.png](https://bitbucket.org/repo/B46gd5/images/3819653683-j8header-3b-large.png)
 
 ***
 3v3 [PIN_01]    &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  [PIN_02] 5v<br>
@@ -34,14 +36,14 @@ GPIO18 - PIN_12: PWM0 [ALT5] <br>
 GPIO19 - PIN_35: PWM1 [ALT5]
 ***
 
-* I2C PINs are defined as follow: ([I2C_Examples](i2c_example)) <br>
+* I2C PINs are defined as follow: ([I2C Examples](i2c_example)) <br>
 GPIO00 - PIN_27: I2C0 - SDA0 [ALT0] <br>
 GPIO01 - PIN_28: I2C0 - SCL0 [ALT0] <br>
 GPIO02 - PIN_03: I2C0 - SDA1 [ALT0] <br>
 GPIO03 - PIN_05: I2C0 - SCL1 [ALT0]
 ***
 
-* SPI PINs are defined as follow: ([Examples]()) <br>
+* SPI PINs are defined as follow: ([SPI Examples](spi_example)) <br>
 GPIO08 - PIN_24: SPI0 - CE0 [ALT0] <br>
 GPIO07 - PIN_26: SPI0 - CE1 [ALT0] <br>
 GPIO09 - PIN_21: SPI0 - MISO [ALT0] <br>
@@ -49,6 +51,6 @@ GPIO10 - PIN_19: SPI0 - MOSI [ALT0] <br>
 GPIO11 - PIN_23: SPI0 - SCLK [ALT0] <br>
 ***
 
-* UART PINs are defined as follow: ([Examples]()) <br>
+* UART PINs are defined as follow: ([UART_Examples](uart_example)) <br>
 GPIO014 - PIN_8: UART - TX0 [ALT0] <br>
 GPIO015 - PIN_10: UART - RX1 [ALT0] <br>
