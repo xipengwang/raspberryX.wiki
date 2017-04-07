@@ -37,8 +37,10 @@ Just have fun here! Write code and play with robots!
 * [UART](uart_example)
 * [MFRC522](mfrc522_example)
 ## Reference
-* [RasPi Pin Despriptions](raspi_pin_description)
+* [BCM2835 datasheet](https://www.raspberrypi.org/wp-content/uploads/2012/02/BCM2835-ARM-Peripherals.pdf)
+* [BCM2835 datasheet errata](http://elinux.org/BCM2835_datasheet_errata#p141)
+* [Raspberry Pi Pin Despriptions](raspi_pin_description)
 * [common_library]()
 * [rpi_library]()
-* [MFRC522_Library]()
+* [mfrc522_library]()
 * [Structures, variables, functions](structures_variable_functions)
