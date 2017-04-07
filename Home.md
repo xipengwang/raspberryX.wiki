@@ -35,6 +35,7 @@ Just have fun here! Write code and play with robots!
 * [I2C](i2c_example)
 * [SPI](spi_example)
 * [UART](uart_example)
+* [MFRC522](mfrc522 example)
 ## Reference
 * [common_library]()
 * [rpi_library]()
