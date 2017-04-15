@@ -1,7 +1,7 @@
 # I2C Example
 
 ***
-Path: `./src/examples/i2c_test`
+Path: `./src/examples/i2c_test/i2c_test.c`
 
 * We use [BMP180](https://cdn-shop.adafruit.com/datasheets/BST-BMP180-DS000-09.pdf) in this example. 
 * Wire connection: (Left side are PINs on BMP180, right side are PINs on Pi)
