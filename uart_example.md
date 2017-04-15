@@ -1,6 +1,6 @@
 # UART Example
 ***
-
+Path: `./src/examples/uart_test/uart_test.c`
 * In this example, we use self-connection.
 * Wire connection.  Connect PIN_08 with PIN_10 on Pi.
   * PIN_08 - PIN_10
