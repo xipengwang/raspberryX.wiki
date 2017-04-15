@@ -36,7 +36,7 @@ Just have fun here! Write code and play with robots!
 * [SPI](spi_example)
 * [UART](uart_example)
 * [BMP180(Temperature sensor)](i2c_example) 
-* [CC2541(Bluetooth Low Energy sensor)](ble_example) <------> [IOS App for robotX](https://github.com/xipengwang/ROBOTX_BLE) <----->[General BLE IOS app]()
+* [CC2541(Bluetooth Low Energy sensor)](ble_example) <----> [IOS App for RobotX](https://github.com/xipengwang/ROBOTX_BLE) <--->[General BLE IOS app]()
 * [MFRC522(RFCard reader)](mfrc522_example)
 ## Reference
 * [BCM2835 datasheet](https://www.raspberrypi.org/wp-content/uploads/2012/02/BCM2835-ARM-Peripherals.pdf)
