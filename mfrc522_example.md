@@ -1,5 +1,7 @@
 # MFRC522 EXAMPLE
 
+Path: `./src/examples/spi_test/mfrc522.c`
+
 ***
 * In this example, we use [MFRC522](http://www.nxp.com/documents/data_sheet/MFRC522.pdf).
 * WIRE connection:
