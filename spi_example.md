@@ -1,7 +1,7 @@
 # SPI Example
 
 ***
-
+Path: `./src/examples/spi_test/spi_test.c`
 * In this example, we use self-connection to test SPI.
 * Wire connection. Connect PIN_19 with PIN_21 on Pi.
    * PIN_19 - PIN_21
